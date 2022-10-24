@@ -8,3 +8,25 @@ Vond Artis een leuke website om te testen omdat ik hier laatst was.
 
 De site heeft volgens lighthouse de volgende toegankelijkheids problemen:
 
+### Namen & labels
+
+* Afbeeldingen hebben geen alt
+* Links geen herkenbare namen
+
+### Praktische tips 
+
+* Zoomfunctie is uitgezet.
+
+***
+
+## Uitleg
+
+* Afbeeldingen die geen alt attribute hebben is erg hinderlijk, screenreaders lezen daardoor de afbeelding code op. Deze is vaak lang en staat geen nuttige info in.
+
+* Als links geen herkenbare namen hebben is het lastig zoeken voor de degene die een screenreader gebruikt. De screenreader zal vaak hetzelfde zeggen.
+
+* Slechtzienden die een zoomfunctie gebruiken is het van belang dat dit gebruikt kan worden, zij zijn hier van afhankelijk soms.
+
+## Oplossing
+
+* Bij de afbeeldingen kan heel makkelijk een alt attribute worden toegevoegd,
