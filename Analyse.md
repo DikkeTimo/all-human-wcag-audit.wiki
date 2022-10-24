@@ -29,4 +29,8 @@ De site heeft volgens lighthouse de volgende toegankelijkheids problemen:
 
 ## Oplossing
 
-* Bij de afbeeldingen kan heel makkelijk een alt attribute worden toegevoegd,
+* Bij de afbeeldingen kan heel makkelijk een alt attribute worden toegevoegd, dit kan worden gedaan in de img element.
+
+* Links moeten betere namen krijgen, dit is te verhelpen door deze goede en duidelijke namen te geven.
+
+* Zoomfunctie is essentieel voor slechtzienden, dit stuk code moet weggehaald worden om ervoor te zorgen dat dit wel werkt: user-scalable="no"
