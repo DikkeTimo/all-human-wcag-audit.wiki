@@ -2,7 +2,7 @@
 
 Vond Artis een leuke website om te testen omdat ik hier laatst was. 
 
-## Score lighthouse
+## Score lighthouse Audit
 
 <img width="50%" alt="Screenshot 2022-10-24 at 10 04 55" src="https://user-images.githubusercontent.com/62908209/197485102-4c49e7d2-1aa7-4568-a829-90e7ad20ef93.png">
 
@@ -34,3 +34,15 @@ De site heeft volgens lighthouse de volgende toegankelijkheids problemen:
 * Links moeten betere namen krijgen, dit is te verhelpen door deze goede en duidelijke namen te geven.
 
 * Zoomfunctie is essentieel voor slechtzienden, dit stuk code moet weggehaald worden om ervoor te zorgen dat dit wel werkt: user-scalable="no"
+
+
+***
+
+
+# Handmatige test
+
+## Keyboard 
+
+Er is geen focus tijdens het tabben op de website, je ziet linksonder dat er dingen worden geselecteerd maar je weet niet welke. Dit is gewoon niet goed.
+
+Met de pijltjes kan je door de pagina heen verticaal, je kan alleen geen enter gebruiken. Met enter ga je namelijk ook verticaal naar beneden. 
