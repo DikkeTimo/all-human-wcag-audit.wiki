@@ -53,7 +53,7 @@ De afbeeldingen hebben geen duidelijke alt tittles, hierdoor is het erg onduidel
 
 ## Interactive element 
 
-
+Voor de screenreader is het duidelijk als je over een link gaat dat deze clickable is. Hiermee weet de gebruiker dat je hier op kan klikken.
 
 ## Headings & Landmarks
 
