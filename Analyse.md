@@ -46,3 +46,7 @@ De site heeft volgens lighthouse de volgende toegankelijkheids problemen:
 Er is geen focus tijdens het tabben op de website, je ziet linksonder dat er dingen worden geselecteerd maar je weet niet welke. Dit is gewoon niet goed.
 
 Met de pijltjes kan je door de pagina heen verticaal, je kan alleen geen enter gebruiken. Met enter ga je namelijk ook verticaal naar beneden. 
+
+## Screenreaders
+
+De afbeeldingen hebben geen duidelijke alt tittles, hierdoor is het erg onduidelijk wat voor afbeeldingen er worden laten zien. De screenreader gaat ook het hele menu langs en leest echt alles voor, echt heel vervelend. 
