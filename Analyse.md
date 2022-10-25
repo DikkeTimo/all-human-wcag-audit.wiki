@@ -43,7 +43,7 @@ De site heeft volgens lighthouse de volgende toegankelijkheids problemen:
 
 ## Keyboard 
 
-Er is geen focus tijdens het tabben op de website, je ziet linksonder dat er dingen worden geselecteerd maar je weet niet welke. Dit is gewoon niet goed.
+Er is geen focus tijdens het tabben op de website, je ziet linksonder dat er dingen worden geselecteerd maar je weet niet welke. Dit is gewoon niet goed. Het is dus totaal niet toegankelijk voor mensen die alleen het toetsenbord kunnen gebruiken, je bent alleen maar aan het tabben zonder dat er iets gebeurd.
 
 Met de pijltjes kan je door de pagina heen verticaal, je kan alleen geen enter gebruiken. Met enter ga je namelijk ook verticaal naar beneden. 
 
