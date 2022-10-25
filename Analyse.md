@@ -50,3 +50,11 @@ Met de pijltjes kan je door de pagina heen verticaal, je kan alleen geen enter g
 ## Screenreaders
 
 De afbeeldingen hebben geen duidelijke alt tittles, hierdoor is het erg onduidelijk wat voor afbeeldingen er worden laten zien sommige afbeeldingen hebben helemaal geen alt attribute, dan leest de reader de broncode voor. De links zijn wel duidelijk.
+
+## Interactive element 
+
+
+
+## Headings & Landmarks
+
+
