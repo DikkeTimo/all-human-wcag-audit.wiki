@@ -60,7 +60,7 @@ Er zijn best veel non-interactive elements, menubalk, mijnartis en zoekbalk zijn
 
 De site is niet lekker opgebouwd, alles staat in een main div. Er wordt dus geen gebruikt gemaakt van articles. Het is opgebouwd uit een header, main en footer.
 
-Er wordt ook gebruikt gemaakt van h1 en h5, het is dus duidelijk wat belangrijk is en wat zij willen laten zien aan de bezoeker. Het is met een screenreader moeilijk om door de pagina heen te gaan omdat je eigenlijk alleen een header, main en footer hebt.
+Er wordt ook gebruikt gemaakt van h1 en h5, het is dus duidelijk wat belangrijk is en wat zij willen laten zien aan de bezoeker. Maar met een screenreader is moeilijk om door de pagina heen te gaan omdat je eigenlijk alleen een header, main en footer hebt.
 
 ## Conclusie
 
