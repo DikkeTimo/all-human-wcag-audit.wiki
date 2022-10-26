@@ -53,8 +53,19 @@ De afbeeldingen hebben geen duidelijke alt tittles, hierdoor is het erg onduidel
 
 ## Interactive element 
 
-Voor de screenreader is het duidelijk als je over een link of buttons gaat dat deze clickable zijn. Hiermee weet de gebruiker dat je hier op kan klikken en doorgestuurd wordt naar een andere pagina.
+
+Er zijn best veel non-interactive elements, menubalk, mijnartis en zoekbalk zijn erg duidelijk. Alleen in het menu kan je niet zien wat je selecteert. 
 
 ## Headings & Landmarks
+
+De site is niet lekker opgebouwd, alles staat in een main div. Er wordt dus geen gebruikt gemaakt van articles. Het is opgebouwd uit een header, main en footer.
+
+Er wordt ook gebruikt gemaakt van h1 en h5, het is dus duidelijk wat belangrijk is en wat zij willen laten zien aan de bezoeker. Het is met een screenreader moeilijk om door de pagina heen te gaan omdat je eigenlijk alleen een header, main en footer hebt.
+
+## Conclusie
+
+Met een score van 77% is veel te verbeteren op deze site voor toegankelijkheid, iemand die geen muis kan bedienen zal niet door de website heen kunnen. Doordat er geen goede alt attributes zijn is het erg vervelend dat de screenreader hele broncode van de img voor gaat lezen. 
+
+Het is dus in het algemeen lastig om door de website heen te gaan, omdat het niet goed is opgebouwd.
 
 
