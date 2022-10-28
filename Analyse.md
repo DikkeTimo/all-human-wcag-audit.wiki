@@ -21,7 +21,7 @@ De site heeft volgens lighthouse de volgende toegankelijkheids problemen:
 
 ## Uitleg
 
-* Afbeeldingen die geen alt attribute hebben is erg hinderlijk, screenreaders lezen daardoor de afbeelding code op. Deze is vaak lang en staat geen nuttige info in.
+* Afbeeldingen die geen alt attribute hebben is erg hinderlijk, screenreaders lezen daardoor de afbeelding url op. Deze is vaak lang en staat geen nuttige info in.
 
 * Als links geen herkenbare namen hebben is het lastig zoeken voor de degene die een screenreader gebruikt. De screenreader zal vaak hetzelfde zeggen.
 
@@ -49,7 +49,7 @@ Met de pijltjes kan je door de pagina heen verticaal, je kan alleen geen enter g
 
 ## Screenreaders
 
-De afbeeldingen hebben geen duidelijke alt tittles, hierdoor is het erg onduidelijk wat voor afbeeldingen er worden laten zien sommige afbeeldingen hebben helemaal geen alt attribute, dan leest de reader de broncode voor. De links zijn wel duidelijk.
+De afbeeldingen hebben geen duidelijke alt titles, hierdoor is het erg onduidelijk wat voor afbeeldingen er worden laten zien sommige afbeeldingen hebben helemaal geen alt attribute, dan leest de reader de broncode voor. De links zijn wel duidelijk.
 
 ## Interactive element 
 
@@ -58,7 +58,7 @@ Er zijn best veel non-interactive elements, menubalk, mijnartis en zoekbalk zijn
 
 ## Headings & Landmarks
 
-De site is niet lekker opgebouwd, alles staat in een main div. Er wordt dus geen gebruikt gemaakt van articles. Het is opgebouwd uit een header, main en footer.
+De site is niet lekker opgebouwd, alles staat in een main element. Er wordt dus geen gebruikt gemaakt van articles. Het is opgebouwd uit een header, main en footer.
 
 Er wordt ook gebruikt gemaakt van h1 en h5, het is dus duidelijk wat belangrijk is en wat zij willen laten zien aan de bezoeker. Maar met een screenreader is moeilijk om door de pagina heen te gaan omdat je eigenlijk alleen een header, main en footer hebt.
 
